@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VIDVDocKit",
-            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVDocKit/2.1.0/VIDVDocKit.zip",
-            checksum: "6d36551f02eea4d44e6820cc00fbbd0a8233c631ef52a3173147ef9ced6389e8"
+            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVDocKit/2.1.1/VIDVDocKit.zip",
+            checksum: "e461867051dfe25829a4d046ad10711f6c558698fe4263ed5e4af644ef7c8559"
         )
     ]
 )
