@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "VIDVDockitUAE",
+    name: "VIDVDocKit",
     platforms: [
         .iOS(.v15)
     ],
     products: [
         .library(
-            name: "VIDVDockitUAE",
-            targets: ["VIDVDockitUAEWrapper"]
+            name: "VIDVDocKit",
+            targets: ["VIDVDocKitWrapper"]
         )
     ],
     dependencies: [
@@ -18,18 +18,18 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "VIDVDockitUAEWrapper",
+            name: "VIDVDocKitWrapper",
             dependencies: [
-                .target(name: "VIDVDockitUAE"),
+                .target(name: "VIDVDocKit"),
                 .product(name: "UqudoSDK", package: "SPM-UqudoSDK"),
                 .product(name: "OpenSSL", package: "OpenSSL")
             ],
-            path: "Sources/VIDVDockitUAEWrapper"
+            path: "Sources/VIDVDocKitWrapper"
         ),
         .binaryTarget(
-            name: "VIDVDockitUAE",
-            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVDocKit/1.0.0-uae/VIDVDockitUAE.zip",
-            checksum: "6e6907e2bafadb1d6ae8b1895dd923e1b1dfe9e5b313f8d7c15e5b374459737a"
+            name: "VIDVDocKit",
+            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVDocKit/1.0.0-uae/VIDVDocKit.zip",
+            checksum: "d8a81d7c870551c31bc8b1ee0de20f01534a4c3fc333f856e0ab5f767d740bec"
         )
     ]
 )
